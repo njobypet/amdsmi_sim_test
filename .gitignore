@@ -1,0 +1,4 @@
+build/
+*.o
+*.d
+amdsmi_sim_test
